@@ -16,74 +16,74 @@ Dependecies are as follow:
 ## Understand the configs
 
 - **Config.Locale:** (`string`)
-    - _The language of the script translation (you can create other files in locales folder)_
+    - The language of the script translation (you can create other files in locales folder)
 
 - **Config.timeToTeleport:** (`intager`)
-    - _How much time it should takes to actually teleport the player after paying_
+    - How much time it should takes to actually teleport the player after paying
 
 - **Config.maxDistanceToTeleport:** (`intager`)
-    - _Max distance the player is allowed to get to (during Config.timeToTeleport) before failing the extraction_
+    - Max distance the player is allowed to get to (during Config.timeToTeleport) before failing the extraction
 
 - **Config.price:** (`array`)
     - **item:** (`string`)
-        - _The id of the item that should be used as a payment_
+        - The id of the item that should be used as a payment
     - **quantity:** (`intager`)
-        - _The number of items that should be used as a payment_
+        - The number of items that should be used as a payment
 
 - **Config.ignoreJob:** (`boolean`)
-    - _If the script should ignore your job while deciding where to teleport the player_
+    - If the script should ignore your job while deciding where to teleport the player
 
 - **Config.defaultHome:** (`array`) <br>
-_Where the script should teleport you if ignoreJob is set to true_
+Where the script should teleport you if ignoreJob is set to true
     - **x:** (`number`)
-        - _X coordinate for teleporting_
+        - X coordinate for teleporting
     - **y:** (`number`)
-        - _Y coordinate for teleporting_
+        - Y coordinate for teleporting
     - **z:** (`number`)
-        - _Z coordinate for teleporting_
+        - Z coordinate for teleporting
     - **heading:** (`number`)
-        - _Heading for teleporting_
+        - Heading for teleporting
 
 - **Config.homes:** (`array`) <br>
-_Various "homes" for the different jobs that you set up_
+Various "homes" for the different jobs that you set up
     - **(`array`)**
         - **jobname:** (`string`)
-            - _Name of the job corrisponding to the coordinates_
+            - Name of the job corrisponding to the coordinates
         - **x:** (`number`)
-            - _X coordinate for teleporting_
+            - X coordinate for teleporting
         - **y:** (`number`)
-            - _Y coordinate for teleporting_
+            - Y coordinate for teleporting
         - **z:** (`number`)
-            - _Z coordinate for teleporting_
+            - Z coordinate for teleporting
         - **heading:** (`number`)
-            - _Heading for teleporting_
+            - Heading for teleporting
 
 - **Config.MinusOne:** (`boolean`)
-    - _If the script should take in consideration that most of the ways to get coordinates while in game output head coords while the script needs feet coordinates to spawn ped_
+    - If the script should take in consideration that most of the ways to get coordinates while in game output head coords while the script needs feet coordinates to spawn ped
 
 - **Config.location:** (`array`) <br>
-_Location at which peds and interact button should appear (to start the extraction)_
+Location at which peds and interact button should appear (to start the extraction)
     - (`array`)
         - **name:** (`string`)
-            - _Isn't used but needs to be different for each location_
+            - Isn't used but needs to be different for each location
         - **x:** (`number`)
-            - _X coordinates to spawn ped and marker_
+            - X coordinates to spawn ped and marker
         - **y:** (`number`)
-            - _Y coordinates to spawn ped and marker_
+            - Y coordinates to spawn ped and marker
         - **z:** (`number`)
-            - _Z coordinates to spawn ped and marker_
+            - Z coordinates to spawn ped and marker
         - **heading:** (`number`)
-            - _Heading for the ped to spawn_
+            - Heading for the ped to spawn
         - **model:** (`string`)
-            - _Ped model_ ([example](https://docs.fivem.net/docs/game-references/ped-models/))
+            - Ped model ([example](https://docs.fivem.net/docs/game-references/ped-models/))
         - **gender:** (`string`)
-            - _Gender of the ped you are trying to spawn (male or female)_
+            - Gender of the ped you are trying to spawn (male or female)
         - **animDict:** (`string`)
-            - _animDict for the emote you want the ped to use_
+            - animDict for the emote you want the ped to use
         - **animName:** (`string`)
-            - _animName for the emote you want the ped to use_
+            - animName for the emote you want the ped to use
         - **isRendered:** (`boolean`)
-            - _If the ped should be visible_
+            - If the ped should be visible
         - **ped:** (`nil`)
             - **DON'T CHANGE IT**
 
