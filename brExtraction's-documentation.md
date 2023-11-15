@@ -18,16 +18,16 @@ Dependecies are as follow:
 - **Config.Locale:** (`string`)
     - The language of the script translation (you can create other files in locales folder)
 
-- **Config.timeToTeleport:** (`intager`)
+- **Config.timeToTeleport:** (`integer`)
     - How much time it should takes to actually teleport the player after paying
 
-- **Config.maxDistanceToTeleport:** (`intager`)
+- **Config.maxDistanceToTeleport:** (`integer`)
     - Max distance the player is allowed to get to (during Config.timeToTeleport) before failing the extraction
 
 - **Config.price:** (`array`)
     - **item:** (`string`)
         - The id of the item that should be used as a payment
-    - **quantity:** (`intager`)
+    - **quantity:** (`integer`)
         - The number of items that should be used as a payment
 
 - **Config.ignoreJob:** (`boolean`)
@@ -35,13 +35,13 @@ Dependecies are as follow:
 
 - **Config.defaultHome:** (`array`) <br>
 Where the script should teleport you if ignoreJob is set to true
-    - **x:** (`number`)
+    - **x:** (`float`)
         - X coordinate for teleporting
-    - **y:** (`number`)
+    - **y:** (`float`)
         - Y coordinate for teleporting
-    - **z:** (`number`)
+    - **z:** (`float`)
         - Z coordinate for teleporting
-    - **heading:** (`number`)
+    - **heading:** (`float`)
         - Heading for teleporting
 
 - **Config.homes:** (`array`) <br>
@@ -49,13 +49,13 @@ Various "homes" for the different jobs that you set up
     - **(`array`)**
         - **jobname:** (`string`)
             - Name of the job corrisponding to the coordinates
-        - **x:** (`number`)
+        - **x:** (`float`)
             - X coordinate for teleporting
-        - **y:** (`number`)
+        - **y:** (`float`)
             - Y coordinate for teleporting
-        - **z:** (`number`)
+        - **z:** (`float`)
             - Z coordinate for teleporting
-        - **heading:** (`number`)
+        - **heading:** (`float`)
             - Heading for teleporting
 
 - **Config.MinusOne:** (`boolean`)
@@ -66,13 +66,13 @@ Location at which peds and interact button should appear (to start the extractio
     - (`array`)
         - **name:** (`string`)
             - Isn't used but needs to be different for each location
-        - **x:** (`number`)
+        - **x:** (`float`)
             - X coordinates to spawn ped and marker
-        - **y:** (`number`)
+        - **y:** (`float`)
             - Y coordinates to spawn ped and marker
-        - **z:** (`number`)
+        - **z:** (`float`)
             - Z coordinates to spawn ped and marker
-        - **heading:** (`number`)
+        - **heading:** (`float`)
             - Heading for the ped to spawn
         - **model:** (`string`)
             - Ped model ([example](https://docs.fivem.net/docs/game-references/ped-models/))
@@ -90,14 +90,14 @@ Location at which peds and interact button should appear (to start the extractio
 - **Config.blip:** (`array`)
     - **enabled:** (`boolean`)
         - If blips in map should be enabled
-    - **sprite:** (`intager`)
+    - **sprite:** (`integer`)
         - Which sprite should appear in map ([example](https://docs.fivem.net/docs/game-references/blips/#blips))
-    - **colour:** (`intager`)
+    - **colour:** (`integer`)
         - Which colour should the blips have ([example](https://docs.fivem.net/docs/game-references/blips/#blip-colors))
-    - **display:** (`intager`)
+    - **display:** (`integer`)
         - Which display mode the blips should follow ([example](https://docs.fivem.net/natives/?_0x9029B2F3DA924928)) <br>
 (shows on both / only minimap / only map / both but isn't clicable etc...)
-    - **scale:** (`number`)
+    - **scale:** (`float`)
         - The dimension of the blip (defaults is 1, minimum is 0.1)
 
 ## An example of a working Config
